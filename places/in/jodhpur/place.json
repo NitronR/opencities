@@ -1,0 +1,159 @@
+{
+  "id": "in/jodhpur",
+  "name": "Jodhpur",
+  "region": "Rajasthan",
+  "country": "India",
+  "names": {
+    "zh": {
+      "name": "焦特布尔",
+      "region": "拉贾斯坦邦"
+    },
+    "es": {
+      "name": "Jodhpur",
+      "region": "Rajastán"
+    },
+    "fr": {
+      "name": "Jodhpur",
+      "region": "Rajasthan"
+    },
+    "ja": {
+      "name": "ジョードプル",
+      "region": "ラージャスターン州"
+    },
+    "de": {
+      "name": "Jodhpur",
+      "region": "Rajasthan"
+    },
+    "pt": {
+      "name": "Jodhpur",
+      "region": "Rajasthan"
+    },
+    "it": {
+      "name": "Jodhpur",
+      "region": "Rajasthan"
+    },
+    "ko": {
+      "name": "조드푸르",
+      "region": "라자스탄"
+    },
+    "hi": {
+      "name": "जोधपुर",
+      "region": "राजस्थान"
+    },
+    "pl": {
+      "name": "Jodhpur",
+      "region": "Rajasthan"
+    },
+    "ru": {
+      "name": "Джодхпур",
+      "region": "Раджастхан"
+    },
+    "he": {
+      "name": "ג'ודפור",
+      "region": "רג'סטאן"
+    },
+    "fi": {
+      "name": "Jodhpur",
+      "region": "Rajasthan"
+    },
+    "ar": {
+      "name": "جودبور",
+      "region": "راجستان"
+    },
+    "id": {
+      "name": "Jodhpur",
+      "region": "Rajasthan"
+    },
+    "tr": {
+      "name": "Jodhpur",
+      "region": "Rajasthan"
+    },
+    "vi": {
+      "name": "Jodhpur",
+      "region": "Rajasthan"
+    },
+    "ne": {
+      "name": "जोधपुर",
+      "region": "Rajasthan"
+    },
+    "th": {
+      "name": "Jodhpur",
+      "region": "Rajasthan"
+    }
+  },
+  "kind": "city",
+  "center": [
+    26.29,
+    73.019
+  ],
+  "reach": 4500,
+  "population": 2330000,
+  "populationSource": "https://www.openstreetmap.org/way/31725312",
+  "qualifies": "Jodhpur has about 2,330,000 people.",
+  "osm": "way/31725312",
+  "wikidata": "Q200019",
+  "style": "jodhpur",
+  "private": ["w327550305","w327550352","w327550460","w327550659","w372434993","w592919267","w648649321","w1134559443","w1135500586","w1135851561","w1300890137","w1300891105"],
+  "maintainers": [
+    "NitronR"
+  ],
+  "photos": null,
+  "counts": {
+    "mapped": 43034,
+    "drawn": 26000,
+    "recorded": 0,
+    "floors": 12,
+    "guessed": 25988,
+    "sections": 15,
+    "bridges": 135,
+    "trees": 3499,
+    "mappedTrees": 712
+  },
+  "relief": 98,
+  "built": "2026-12-27",
+  "added": "2026-12-27",
+  "sources": [
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "used": "Buildings, streets, water, parks"
+    },
+    {
+      "name": "Terrain Tiles (Mapzen, hosted by AWS)",
+      "license": "Various open licenses",
+      "url": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+      "used": "Ground heights"
+    },
+    {
+      "name": "NitronR · Jodhpur in 3D",
+      "license": "ODbL-1.0",
+      "url": "https://jodhpur-3d.pages.dev/",
+      "used": "Original procedural models of Mehrangarh, Ghanta Ghar, Jaswant Thada, Umaid Bhawan Palace and Chamunda Mata Mandir"
+    }
+  ],
+  "view": {
+    "at": [
+      26.298072,
+      73.018782
+    ],
+    "facing": 302,
+    "distance": 790,
+    "rise": 0.36
+  },
+  "walk": {
+    "at": [
+      26.294841,
+      73.023992
+    ],
+    "facing": 0,
+    "rise": -0.3
+  },
+  "landmarks": [
+    {"id":"w31725311","name":"Mehrangarh Fort","wikidata":"Q1483099","names":{"zh":"梅兰加尔城堡","es":"Fortaleza de Mehrangarh","fr":"Fort de Mehrangarh","ja":"メヘラーンガル城","de":"Meherangarh","pt":"Forte de Mehrangarh","it":"Forte Mehrangarh","hi":"मेहरानगढ़ दुर्ग","pl":"Twierdza Mehrangarh","ru":"Мехрангарх","he":"מבצר מהראנגר","ar":"حصن ميهرانغاره","ne":"मेहरानगढ","th":"เมหรานครห์"}},
+    {"id":"w1007056158","name":"Ghanta Ghar","names":{"zh":"焦特布尔钟楼","hi":"घंटाघर"},"wikidata":"Q5555624"},
+    {"id":"w1243541823","name":"Jaswant Thada","names":{"zh":"贾斯旺萨达陵墓","es":"Jaswant Thada","de":"Jaswant Thada","hi":"जसवंत थड़ा","th":"ชัสวันต์ถฑา"},"wikidata":"Q2757674"},
+    {"id":"w364457868","name":"Umaid Bhawan Palace","wikidata":"Q2307382","names":{"zh":"乌麦·巴哈旺皇宫","es":"Palacio Umaid Bhawan","fr":"Umaid Bhawan Palace","ja":"ウメイド・バーワン・パレス","de":"Umaid-Bhavan-Palast","pt":"Palácio Umaid Bhawan","hi":"उम्मेद भवन पैलेस","pl":"Umaid Bhawan","ru":"Умайд-Бхаван","ar":"قصر أوميد بهاوان","th":"วังอุเมดภวัน"}},
+    {"id":"w1135526927","name":"Chamunda Mata Mandir","names":{"hi":"चामुण्डा माता मंदिर"}}
+  ]
+}

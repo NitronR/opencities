@@ -4,6 +4,8 @@ import type { Look } from "./shaders.ts";
 export const STYLES: Record<string, Look> = {
   // Clapboard rows in every color of paint, with white trim, red brick by the harbor and slate gray siding farther out, under dark shingles, on gray sandstone and spruce heath.
   "stjohns": {walls: ["#dcdad1", "#8f5546", "#b3b5b1", "#c9c0ab", "#7f8a92", "#a99f8e"], roofs: ["#6c6d70", "#85837f", "#57595d"], ground: "#9b998f", road: "#626367", green: "#647f47", tiles: ["#47484c", "#54514f", "#5b4640", "#454f58"], wild: "#646f4c", glass: 0.3, conifers: true},
+  // Indigo limewash, chalk and sandstone, with pale flat roof terraces on the rocky Jodhpur ridge.
+  jodhpur: { walls: ["#759bc0", "#9bbbd1", "#658fbf", "#c8dce2", "#e7d8bf", "#d2b69b", "#ede2cf", "#d1c5b5", "#d09d7b"], roofs: ["#d1bda6", "#cbb7a2", "#b2baba", "#93b3c9", "#dcd1bd"], ground: "#bb9c7d", road: "#746c64", green: "#838044", wild: "#948357", rock: "#ac8064", glass: 0.2 },
   city: { walls: ["#b9b2a4", "#a4694f", "#cdc3b1", "#97989a", "#d6cdbd", "#8f7a68"], roofs: ["#a6a5a2", "#8a8987", "#c9c6c0"], ground: "#a19e96", road: "#66666a", green: "#647b4c" },
   vancouver: { walls: ["#9aaeb5", "#d8d2c7", "#94afab", "#b8c6c7", "#b4866f", "#d3dad7"], roofs: ["#97a3a6", "#828e94", "#b9c1bf"], ground: "#a29f96", road: "#62676e", green: "#537a50", tiles: ["#696e73", "#586165", "#875d51"] },
   newengland: { walls: ["#e9e5dc", "#a2553f", "#f0ede6", "#8e5344", "#d5cbb8", "#b7b9b5"], roofs: ["#6b6d70", "#84807a", "#54585c"], ground: "#98a07f", road: "#67676b", green: "#66804b", wild: "#6c7d58", tiles: ["#5d6166", "#6f6a65", "#4f5459", "#7a5a4c"] },
